@@ -20,3 +20,10 @@ and the model turns it into a natural-language reply.
 2. `pip install google-genai python-dotenv`
 3. Create `.env` with `GEMINI_API_KEY=your_key`
 4. `python main.py`
+
+## Screenshots
+ ### Code
+ <img width="1920" height="1080" alt="Screenshot (209)" src="https://github.com/user-attachments/assets/89f0defa-6e44-4264-bc9d-82b74adb8b4f" />
+
+ ### Output
+ <img width="1920" height="1080" alt="Screenshot (210)" src="https://github.com/user-attachments/assets/dfed74b5-a000-4719-9089-b2d4b9404f12" />
